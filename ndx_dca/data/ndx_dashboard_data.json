@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-11 20:20:21",
+ "generated_at": "2026-12-12 11:55:01",
  "last_trading_day": "2026-12-11",
  "is_trading_day": true,
- "ndx": 26280.51,
- "ndx_change_pct": 1.16,
- "vix": 23.88,
- "ndx_ma200": 27877.81,
- "ndx_ma200_ratio": 0.9427,
+ "ndx": 26312.85,
+ "ndx_change_pct": 1.28,
+ "vix": 23.25,
+ "ndx_ma200": 27877.97,
+ "ndx_ma200_ratio": 0.9439,
  "cnn_fng_score": 24.46,
  "cnn_fng_rating": "extreme fear",
  "score_ma200": -2,
- "pct_ma200": 12.6,
+ "pct_ma200": 12.9,
  "score_vix": -1,
  "score_cnn": -2,
- "pct_vix": 80.8,
+ "pct_vix": 79.0,
  "pct_cnn": 7.5,
  "composite_score": -2,
  "valuation_level": "moderately_undervalued",
@@ -28,10 +28,10 @@
  "start_date": "2026-07-10",
  "total_invested": 662000.0,
  "total_shares": 23.793693,
- "current_value": 625310.0,
- "pnl": -36690.0,
- "return_rate": -5.54,
- "ndx_return_since_start": -11.88,
+ "current_value": 626080.0,
+ "pnl": -35920.0,
+ "return_rate": -5.43,
+ "ndx_return_since_start": -11.78,
  "ndx_start_value": 29825.11,
  "portfolio_max_dd": -0.0105,
  "ndx_max_dd_since_start": -0.1984,
@@ -397,7 +397,7 @@
   26691.38,
   26852.44,
   25980.12,
-  26280.51
+  26312.85
  ],
  "ma200_180": [
   24212.9109,
@@ -579,7 +579,7 @@
   27856.1376,
   27863.7067,
   27869.1511,
-  27877.8102
+  27877.9719
  ],
  "vix_180": [
   25.5,
@@ -761,7 +761,7 @@
   21.83,
   20.73,
   26.23,
-  23.88
+  23.25
  ],
  "cnn_ts": [
   "2026-03-31",
@@ -1849,7 +1849,7 @@
   0.9581866798360446,
   0.9637066700820534,
   0.9322178457025194,
-  0.9427035269793177
+  0.9438581147289268
  ],
  "hist_ts": [
   "2026-07-10",
