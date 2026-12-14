@@ -1,8 +1,8 @@
 {
  "current": {
-  "score": 27.9428571428571,
-  "rating": "fear",
-  "timestamp": "2026-12-14T14:44:03+00:00"
+  "score": 24.4285714285714,
+  "rating": "extreme fear",
+  "timestamp": "2026-12-14T20:12:00+00:00"
  },
  "previous_close": 24.4571428571429,
  "previous_1_week": 31.2857142857143,
@@ -1261,13 +1261,13 @@
   },
   {
    "date": "2026-12-14",
-   "score": 27.9428571428571,
-   "rating": "fear"
+   "score": 24.4285714285714,
+   "rating": "extreme fear"
   },
   {
    "date": "2026-12-14",
-   "score": 27.9428571428571,
-   "rating": "fear"
+   "score": 24.4285714285714,
+   "rating": "extreme fear"
   }
  ]
 }
