@@ -1,19 +1,14 @@
 {
  "current": {
-  "score": 52.2,
+  "score": 49.1714285714286,
   "rating": "neutral",
-  "timestamp": "2026-12-29T11:33:46+00:00"
+  "timestamp": "2026-12-29T23:59:46+00:00"
  },
  "previous_close": 52.2857142857143,
  "previous_1_week": 48.8857142857143,
  "previous_1_month": 29.4571428571429,
  "previous_1_year": 47.885714285714286,
  "history": [
-  {
-   "date": "2025-12-29",
-   "score": 47.885714285714286,
-   "rating": "neutral"
-  },
   {
    "date": "2025-12-30",
    "score": 46.114285714285714,
@@ -1261,17 +1256,17 @@
   },
   {
    "date": "2026-12-28",
-   "score": 52.2,
+   "score": 50.7142857142857,
    "rating": "neutral"
   },
   {
    "date": "2026-12-29",
-   "score": 52.2,
+   "score": 49.1714285714286,
    "rating": "neutral"
   },
   {
    "date": "2026-12-29",
-   "score": 52.2,
+   "score": 49.1714285714286,
    "rating": "neutral"
   }
  ]
